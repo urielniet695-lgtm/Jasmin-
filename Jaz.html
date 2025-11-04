@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cuida tu Salud — Campaña de Higiene Personal</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background:#fff0f5;
+      color:#333;
+      margin:0;
+      padding:0;
+    }
+
+    header {
+      background:linear-gradient(90deg,#ff7bac,#ffaec9);
+      color:#fff;
+      padding:15px;
+      text-align:center;
+      font-size:1.4rem;
+      font-weight:bold;
+      box-shadow:0 4px 10px rgba(255,105,180,0.3);
+    }
+
+    .container { max-width:900px; margin:0 auto; padding:20px; }
+
+    .hero {
+      background:#ffe4ec;
+      border-radius:16px;
+      padding:20px;
+      text-align:center;
+      box-shadow:0 5px 15px rgba(255,182,193,0.3);
+    }
+    .hero img {
+      width:260px;
+      border-radius:16px;
+      margin-top:10px;
+    }
+
+    h2 { color:#ff4081; text-align:center; margin-top:30px; }
+
+    .grid {
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+      gap:20px;
+      margin-top:20px;
+    }
+
+    .card {
+      background:#fff;
+      border-radius:16px;
+      box-shadow:0 5px 10px rgba(255,105,180,0.2);
+      text-align:center;
+      padding:15px;
+    }
+
+    .card img {
+      width:100%;
+      border-radius:12px;
+      margin-bottom:10px;
+    }
+
+    /* Sección del botón centrado */
+    .button-section {
+      background:#fff;
+      border-radius:16px;
+      box-shadow:0 5px 15px rgba(255,105,180,0.2);
+      padding:40px 20px;
+      text-align:center;
+      margin-top:40px;
+      position:relative;
+      overflow:hidden;
+    }
+
+    .button-section h2 {
+      color:#ff4081;
+      margin-bottom:10px;
+    }
+
+    .button-section p {
+      color:#666;
+      margin-bottom:25px;
+      font-size:1rem;
+    }
+
+    .btn {
+      background:linear-gradient(90deg,#ff7bac,#ff4081);
+      color:#fff;
+      border:none;
+      padding:15px 45px;
+      border-radius:12px;
+      font-size:1.2rem;
+      font-weight:bold;
+      cursor:pointer;
+      text-decoration:none;
+      position:relative;
+      overflow:hidden;
+      box-shadow:0 5px 10px rgba(255,105,180,0.3);
+      transition:all 0.3s ease;
+      display:inline-block;
+    }
+
+    /* ✨ Efecto de brillo al pasar el cursor */
+    .btn::before {
+      content:"";
+      position:absolute;
+      top:0;
+      left:-75%;
+      width:50%;
+      height:100%;
+      background:rgba(255,255,255,0.5);
+      transform:skewX(-25deg);
+      transition:0.5s;
+    }
+
+    .btn:hover::before {
+      left:125%;
+    }
+
+    .btn:hover {
+      transform:scale(1.08);
+      box-shadow:0 10px 20px rgba(255,105,180,0.4);
+    }
+  </style>
+</head>
+<body>
+
+  <header>🌸 Cuida tu Salud 🌸</header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Cuida tu Salud y tu Higiene</h1>
+      <p>Aprende hábitos saludables para mantenerte limpio, feliz y con energía todos los días. 💖</p>
+      <img src="https://cdn.pixabay.com/photo/2020/04/13/20/38/wash-your-hands-5034434_960_720.jpg" alt="Niña lavándose las manos">
+    </section>
+
+    <h2>Consejos de Higiene Personal</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>🧼 Lavado de manos</h3>
+        <img src="https://cdn.pixabay.com/photo/2017/03/20/23/01/wash-2165400_960_720.jpg" alt="Lavado de manos">
+        <p>Lávate las manos con agua y jabón por al menos 20 segundos para eliminar gérmenes. 👋</p>
+      </div>
+
+      <div class="card">
+        <h3>🪥 Higiene bucal</h3>
+        <img src="https://cdn.pixabay.com/photo/2017/08/06/21/07/toothbrush-2595045_960_720.jpg" alt="Cepillo dental">
+        <p>Cepíllate los dientes dos veces al día y sonríe con confianza. 😁</p>
+      </div>
+
+      <div class="card">
+        <h3>🚿 Baño diario</h3>
+        <img src="https://cdn.pixabay.com/photo/2016/03/31/19/14/shower-1292080_960_720.png" alt="Ducha e higiene personal">
+        <p>Un baño diario ayuda a mantener la piel limpia y fresca. 🌸</p>
+      </div>
+
+      <div class="card">
+        <h3>💧 Beber agua</h3>
+        <img src="https://cdn.pixabay.com/photo/2016/03/05/19/02/water-1238890_960_720.jpg" alt="Vaso de agua saludable">
+        <p>Beber agua mantiene tu cuerpo hidratado y lleno de energía. 💦</p>
+      </div>
+    </div>
+
+    <!-- Botón centrado con brillo -->
+    <section class="button-section">
+      <h2>Participa en nuestro cuestionario 💕</h2>
+      <p>Responde unas breves preguntas para ayudarnos a mejorar la campaña de higiene.</p>
+      <a class="btn" href="https://forms.gle/bAdx5Td8Y8zYHpeh7" target="_blank">Responder cuestionario 💌</a>
+    </section>
+
+  </main>
+
+  <footer style="text-align:center;color:#777;margin-top:30px;padding:20px;">
+    <p>©️ 2025 Cuida tu Salud — Campaña de Higiene Personal</p>
+    <p>Diseñado con amor y tonos rosados 💗</p>
+  </footer>
+
+</body>
+  </html>
